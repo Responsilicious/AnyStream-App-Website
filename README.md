@@ -10,7 +10,7 @@ public/
   assets/css/site.css   styles (colour tokens at the top)
   assets/js/site.js     mobile menu and screenshot lightbox
   assets/img/screens/   app screenshots (WebP + JPEG fallback, full 16:9)
-  assets/video/         feature tour and set-up walkthrough (H.264 MP4, no audio) with poster frames
+  assets/video/         feature tour (H.264 MP4 with an ElevenLabs voiceover) and set-up walkthrough (no audio), with poster frames
   assets/img/brand/     logo (transparent PNG master + 96px-high web copy) and icons
   robots.txt            allows indexing
 ```
