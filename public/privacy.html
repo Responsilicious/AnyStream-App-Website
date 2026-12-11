@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy notice · AnyStream</title>
+  <meta name="description" content="What the AnyStream app does with your data: it keeps your server sign-ins on your device and talks only to your own media servers and, for Plex, plex.tv.">
+  <meta name="theme-color" content="#0B101B">
+  <link rel="icon" href="/assets/img/brand/icon-32.png" sizes="32x32" type="image/png">
+  <link rel="stylesheet" href="/assets/css/site.css">
+  <style>
+    .policy { max-width: 760px; padding-block: 48px 96px; }
+    .policy h1 { font-size: clamp(32px, 5vw, 44px); margin-bottom: 8px; }
+    .policy h2 { font-size: 22px; margin-top: 40px; margin-bottom: 12px; }
+    .policy p, .policy li { color: var(--text-2); line-height: 1.6; }
+    .policy .updated { color: var(--text-2); margin-bottom: 32px; }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="/">
+        <img src="/assets/img/brand/anystream-logo-96.png" width="317" height="96" alt="AnyStream home">
+      </a>
+    </div>
+  </header>
+
+  <main id="main" class="container policy">
+    <h1>Privacy notice</h1>
+    <p class="updated">Last updated 11 December 2026</p>
+
+    <p>AnyStream is a free app for watching your own Jellyfin, Emby and Plex media on Fire TV, Android phones and Android tablets. It has no ads, no analytics and no tracking, and it has no AnyStream account or server of its own. This notice explains what the app handles and where it goes.</p>
+
+    <h2>What stays on your device</h2>
+    <ul>
+      <li>The addresses of the media servers you add.</li>
+      <li>The sign-in tokens those servers or plex.tv give the app when you sign in. Your Jellyfin or Emby password is sent only to your own server to sign in and is not stored. AnyStream never sees your Plex password: you approve the app at plex.tv/link instead.</li>
+      <li>The username you last signed in with on each server, so you don't have to type it again.</li>
+      <li>A random install ID, so your servers can tell this device apart from your others.</li>
+      <li>Your settings, such as the profile you last used and your library sort order.</li>
+    </ul>
+    <p>This information is kept in the app's private storage on your device. It is removed when you sign out of a server, clear the app's data or uninstall the app.</p>
+
+    <h2>Who the app talks to</h2>
+    <ul>
+      <li><strong>Your own media servers.</strong> To sign in, browse your library, play videos and save your watch progress, the app sends requests to the servers you add, with the install ID, a device name such as "Fire TV" or "Android", and the app version. Those servers are run by you or by whoever shares them with you, and their own privacy terms apply.</li>
+      <li><strong>plex.tv</strong>, only if you sign in with Plex: to link the app to your Plex account, list your Plex servers and switch Plex Home profiles. <a href="https://www.plex.tv/about/privacy-legal/" rel="noopener">Plex's privacy policy</a> applies to that.</li>
+      <li><strong>Your local network</strong>, only when you choose "Find servers on this network": the app looks for media servers on the network your device is connected to.</li>
+    </ul>
+    <p>Nothing is sent to AnyStream's developer. The app does not collect or share personal data, location, contacts, or what you watch, and does not sell data.</p>
+
+    <h2>Children</h2>
+    <p>AnyStream is not directed at children. What can be watched depends on the media servers and profiles you connect.</p>
+
+    <h2>Changes and contact</h2>
+    <p>If this notice changes, the new version will be posted on this page with a new date. For questions, contact the developer using the email address on AnyStream's Amazon Appstore or Google Play listing.</p>
+
+    <p><a href="/">Back to AnyStream</a></p>
+  </main>
+</body>
+</html>
